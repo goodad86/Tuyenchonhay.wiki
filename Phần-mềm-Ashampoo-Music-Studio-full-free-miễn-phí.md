@@ -37,4 +37,3 @@ Bước 1 download giveway [tại đây](https://cdn1.ashampoo.net/public/ashglo
 Bước 2 Cài đặt phần mềm,trong quá trinh cài đặt hỏi key ,chọn “Get Activation code” .Sau đó nó sẽ dẫn tới page đăng kí
 Bước 3 Bạn cần điền đầy đủ thông tin và email sau đó click “get it free”
 Bước 4 Kiểm tra email và lấy key
-ghé trang chủ [http://download.net.vn](http://download.net.vn)
